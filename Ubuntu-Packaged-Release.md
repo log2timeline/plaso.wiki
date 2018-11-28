@@ -1,3 +1,16 @@
+# Deprecation warning
+
+**:warning: The Plaso Github wiki is now deprecated**
+
+**:warning: Content was migrated to [ReadTheDocs](https://plaso.readthedocs.io/en/latest/)**
+
+**:warning: The information below is likely to be out of date.**
+
+**:warning: To update the current documentation, send a pull request for change to
+a file in [the docs subdirectory](https://github.com/log2timeline/plaso/tree/master/docs) of the Plaso source tree.**
+
+
+
 ### SANS Investigative Forensic Toolkit (SIFT) Workstation
 
 SIFT workstation version 3 adds the [GIFT PPA](https://launchpad.net/~gift) stable track. All you need to do get the most recent stable release of Plaso is:

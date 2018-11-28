@@ -1,3 +1,15 @@
+# Deprecation warning
+
+**:warning: The Plaso Github wiki is now deprecated**
+
+**:warning: Content was migrated to [ReadTheDocs](https://plaso.readthedocs.io/en/latest/)**
+
+**:warning: The information below is likely to be out of date.**
+
+**:warning: To update the current documentation, send a pull request for change to
+a file in [the docs subdirectory](https://github.com/log2timeline/plaso/tree/master/docs) of the Plaso source tree.**
+
+
 Although plaso is licensed under the [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0), binary builds of plaso include third party code that have been made available under various licenses.
 
 ## Core dependencies

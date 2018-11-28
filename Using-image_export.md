@@ -1,3 +1,15 @@
+# Deprecation warning
+
+**:warning: The Plaso Github wiki is now deprecated**
+
+**:warning: Content was migrated to [ReadTheDocs](https://plaso.readthedocs.io/en/latest/)**
+
+**:warning: The information below is likely to be out of date.**
+
+**:warning: To update the current documentation, send a pull request for change to
+a file in [the docs subdirectory](https://github.com/log2timeline/plaso/tree/master/docs) of the Plaso source tree.**
+
+
 **PAGE WIP**
 
 **image_export** is a command line tool to export file content from a storage media image or device based on various filter criteria, such as extension names, filter paths, file format signature identifiers, file creation date and time ranges, etc.

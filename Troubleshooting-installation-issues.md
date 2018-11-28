@@ -1,3 +1,15 @@
+# Deprecation warning
+
+**:warning: The Plaso Github wiki is now deprecated**
+
+**:warning: Content was migrated to [ReadTheDocs](https://plaso.readthedocs.io/en/latest/)**
+
+**:warning: The information below is likely to be out of date.**
+
+**:warning: To update the current documentation, send a pull request for change to
+a file in [the docs subdirectory](https://github.com/log2timeline/plaso/tree/master/docs) of the Plaso source tree.**
+
+
 # Ubuntu
 
 Installing the plaso on Ubuntu should be a breeze if you follow the instructions [here](https://github.com/log2timeline/plaso/wiki/Ubuntu-Packaged-Release), however sometimes there can be conflicting packages installed that cause plaso not to run properly. Most often this is caused by either some unsupported versions of packages being installed or if for some reason some of the dependencies was installed from source at some point and those dependencies are out of date.

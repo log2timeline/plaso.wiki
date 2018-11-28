@@ -1,3 +1,15 @@
+# Deprecation warning
+
+**:warning: The Plaso Github wiki is now deprecated**
+
+**:warning: Content was migrated to [ReadTheDocs](https://plaso.readthedocs.io/en/latest/)**
+
+**:warning: The information below is likely to be out of date.**
+
+**:warning: To update the current documentation, send a pull request for change to
+a file in [the docs subdirectory](https://github.com/log2timeline/plaso/tree/master/docs) of the Plaso source tree.**
+
+
 * [Setting up and maintaining your development environment](https://github.com/log2timeline/plaso/wiki/Developers-Guide#setting-up-and-maintaining-your-development-environment)
 * [Getting Started](https://github.com/log2timeline/plaso/wiki/Developers-Guide#getting-started)
 * [Design](https://github.com/log2timeline/plaso/wiki/Developers-Guide#design)

@@ -1,3 +1,16 @@
+# Deprecation warning
+
+**:warning: The Plaso Github wiki is now deprecated**
+
+**:warning: Content was migrated to [ReadTheDocs](https://plaso.readthedocs.io/en/latest/)**
+
+**:warning: The information below is likely to be out of date.**
+
+**:warning: To update the current documentation, send a pull request for change to
+a file in [the docs subdirectory](https://github.com/log2timeline/plaso/tree/master/docs) of the Plaso source tree.**
+
+
+
 To install the MacOS packaged release of plaso you need to download the latest version from https://github.com/log2timeline/plaso/releases
 
 Attached to the most recent release (as of this time version 20170930) is a DMG file.
