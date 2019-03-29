@@ -45,7 +45,7 @@
 * [Style guide](https://github.com/log2timeline/plaso/wiki/Style-guide)
 * [Python 3 guide](https://github.com/log2timeline/plaso/wiki/Python-3-Guide)
 * [Code review](https://github.com/log2timeline/plaso/wiki/Codereview)
-* [Adding a new dependency](https://github.com/log2timeline/plaso/wiki/Adding-a-new-dependency)
+* [Adding a new dependency](https://github.com/log2timeline/l2tdocs/blob/master/process/Dependencies.md)
 * [Licenses](https://github.com/log2timeline/plaso/wiki/Licenses-dependencies)
 
 # Troubleshooting
