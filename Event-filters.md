@@ -1,1 +1,0 @@
-The content of this page has been moved to: https://plaso.readthedocs.io/en/latest/sources/user/Event-filters.html

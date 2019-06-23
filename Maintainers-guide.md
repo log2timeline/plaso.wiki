@@ -1,1 +1,0 @@
-This page was moved to: https://github.com/log2timeline/l2tdocs/blob/master/process/Maintainers%20guide.md
