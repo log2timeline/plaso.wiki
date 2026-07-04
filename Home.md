@@ -11,4 +11,4 @@ For more information see:
 
 Status | [Codecov](https://codecov.io/) | [Read the Docs](https://readthedocs.org/) | [PyPI](https://pypi.python.org/pypi)
 --- | --- | --- | ---
-![test_tox](https://github.com/log2timeline/plaso/workflows/test_tox/badge.svg) | [![codecov](https://codecov.io/gh/log2timeline/plaso/branch/master/graph/badge.svg)](https://codecov.io/gh/log2timeline/plaso) | [![Documentation Status](https://readthedocs.org/projects/plaso/badge/?version=latest)](https://plaso.readthedocs.io/en/latest/?badge=latest) | [![PyPI version](https://badge.fury.io/py/plaso.svg)](https://badge.fury.io/py/plaso)
+![test_tox](https://github.com/log2timeline/plaso/workflows/test_tox/badge.svg) | [![codecov](https://codecov.io/gh/log2timeline/plaso/branch/main/graph/badge.svg)](https://codecov.io/gh/log2timeline/plaso) | [![Documentation Status](https://readthedocs.org/projects/plaso/badge/?version=latest)](https://plaso.readthedocs.io/en/latest/?badge=latest) | [![PyPI version](https://badge.fury.io/py/plaso.svg)](https://badge.fury.io/py/plaso)
